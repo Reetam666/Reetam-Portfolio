@@ -1,0 +1,31 @@
+.contact.page {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact.page h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 0.8rem 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.contact-info a {
+  color: #4a90e2;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact-info a:hover {
+  color: #357ab8;
+}
